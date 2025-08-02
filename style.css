@@ -1,0 +1,26 @@
+.mary{
+    color:#FD6E0A ;
+}
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+ul{
+    display: flex;
+    gap: 20px;
+}
+ul li{
+    list-style: none;
+}
+.prot{
+    color: #474747;
+    text-decoration: none;
+}
+.hire{
+    text-decoration: none;
+    color:#ffffff ;
+    padding: 10px;
+    padding-top: 20px;
+
+}
